@@ -116,7 +116,7 @@ Esto pueden ser dos cosas: `NormalExecutionResult` (*4.1) o `InteractiveExecutio
 
 ## (*5) ExecutionError
 
-Misma idea que `ParserError` (*3)...
+Misma idea que `ParserError` (*3) **pero con snapshots**...
 
 ```js
 {
@@ -137,7 +137,8 @@ Misma idea que `ParserError` (*3)...
       }
     },
     region: "ASD" // idem como en las Snapshots (*7)
-  }
+  },
+  snapshots: []
 }
 ```
 
