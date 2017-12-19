@@ -15,6 +15,7 @@ Escribí una interfaz mínima de lo que necesitamos, que incluye cómo usaríamo
     read,
     write
   },
+  getAst,
   parse
 }
 ```
@@ -28,6 +29,7 @@ Clave | Tipo retorno | Descripción
 `setXGobstonesEnabled(isEnabled)` | `-` | Setea un flag que activa o desactiva XGobstones. Default: `false`.
 `read(gbb)` | `Board` (*1) |  Recibe el `gbb` como string y retorna su tablero equivalente.
 `write(board)` | `String` | Recibe el `board` (mismo formato que (*1)) y retorna un string con el GBB.
+`getAst(sourceCode)` | `{ tag: Symbol("Name"), contents: [...] }` | Recibe el `sourceCode` como string y retorna el AST.`
 `parse(sourceCode)` | `ParseResult` (*2) | Recibe el `sourceCode` como string y retorna un objeto con el resultado. Si falla, tira una excepción `ParseError` (*3). Inicialmente lo vamos a usar así y por eso preferí dejarlo simple, más adelante podemos extender esto para que reciba más `sourceCode`s (con argumentos variables) y que pueda recibir o strings u objetos { sourceCode, fileName } para incluir el nombre de archivo.
 
 ## (*1) Board
